@@ -1,0 +1,390 @@
+{
+  "scope": "post-collection reporting only; no schedule or score changed; mathematical oracle, no external calls",
+  "maximum_contexts_with_six_bits": 665,
+  "rows": [
+    {
+      "case": "C01",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 458
+    },
+    {
+      "case": "C01",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 630
+    },
+    {
+      "case": "C02",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 545
+    },
+    {
+      "case": "C02",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 655
+    },
+    {
+      "case": "C03",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 473
+    },
+    {
+      "case": "C03",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 640
+    },
+    {
+      "case": "C04",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 497
+    },
+    {
+      "case": "C04",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 640
+    },
+    {
+      "case": "C05",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 451
+    },
+    {
+      "case": "C05",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 634
+    },
+    {
+      "case": "C06",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 523
+    },
+    {
+      "case": "C06",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 652
+    },
+    {
+      "case": "C07",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 486
+    },
+    {
+      "case": "C07",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 640
+    },
+    {
+      "case": "C08",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 525
+    },
+    {
+      "case": "C08",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 659
+    },
+    {
+      "case": "C09",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 483
+    },
+    {
+      "case": "C09",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 643
+    },
+    {
+      "case": "C10",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 536
+    },
+    {
+      "case": "C10",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    },
+    {
+      "case": "C11",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 484
+    },
+    {
+      "case": "C11",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 660
+    },
+    {
+      "case": "C12",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 448
+    },
+    {
+      "case": "C12",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 626
+    },
+    {
+      "case": "C13",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 535
+    },
+    {
+      "case": "C13",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    },
+    {
+      "case": "C14",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 511
+    },
+    {
+      "case": "C14",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 647
+    },
+    {
+      "case": "C15",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 503
+    },
+    {
+      "case": "C15",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 636
+    },
+    {
+      "case": "C16",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 492
+    },
+    {
+      "case": "C16",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 653
+    },
+    {
+      "case": "C17",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 359
+    },
+    {
+      "case": "C17",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 556
+    },
+    {
+      "case": "C18",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 337
+    },
+    {
+      "case": "C18",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 568
+    },
+    {
+      "case": "C19",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 381
+    },
+    {
+      "case": "C19",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 608
+    },
+    {
+      "case": "C20",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 421
+    },
+    {
+      "case": "C20",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 574
+    },
+    {
+      "case": "C21",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 415
+    },
+    {
+      "case": "C21",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 585
+    },
+    {
+      "case": "C22",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 351
+    },
+    {
+      "case": "C22",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 528
+    },
+    {
+      "case": "C23",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 464
+    },
+    {
+      "case": "C23",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 624
+    },
+    {
+      "case": "C24",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 426
+    },
+    {
+      "case": "C24",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 595
+    },
+    {
+      "case": "C25",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 554
+    },
+    {
+      "case": "C25",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 660
+    },
+    {
+      "case": "C26",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 565
+    },
+    {
+      "case": "C26",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 664
+    },
+    {
+      "case": "C27",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 579
+    },
+    {
+      "case": "C27",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 664
+    },
+    {
+      "case": "C28",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 555
+    },
+    {
+      "case": "C28",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    },
+    {
+      "case": "C29",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 591
+    },
+    {
+      "case": "C29",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 664
+    },
+    {
+      "case": "C30",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 568
+    },
+    {
+      "case": "C30",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    },
+    {
+      "case": "C31",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 553
+    },
+    {
+      "case": "C31",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    },
+    {
+      "case": "C32",
+      "sample_size": 32,
+      "nominal_vector_evaluations": 2016,
+      "distinct_conditioning_contexts": 544
+    },
+    {
+      "case": "C32",
+      "sample_size": 256,
+      "nominal_vector_evaluations": 16128,
+      "distinct_conditioning_contexts": 665
+    }
+  ]
+}

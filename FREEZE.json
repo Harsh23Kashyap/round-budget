@@ -1,0 +1,12 @@
+{
+  "state": "before_selected_cohort_scoring",
+  "numpy": "2.4.4",
+  "paper_version": "2511.04647v2",
+  "files": {
+    "PROTOCOL.md": "425973e79cb6ced1c1becc8937bda3a894f3c908251dd3d196a99d561bdddbba",
+    "build_cohort.py": "a698fa1758d07249be235a53dd240a3ff92f2ee0211bee0fcbe5bcbb55f7d9f1",
+    "cohort.json": "0021b8a157cea068af1ac94ef5c9191c6b0449f7e9070e340acb4c54c815c5e0",
+    "study.py": "6f40cfbd9bd4d1730931c5447a6a1383c161d6c441e0ce3a3090966e641958a1",
+    "check.py": "67b0c411660e03811a75d462473c0c0b6d96a021dd8bdea782c44e518babdf26"
+  }
+}
